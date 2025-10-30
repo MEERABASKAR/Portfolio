@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meera B - Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>MEERA B</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="download" class="btn">Download CV</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <h2>Hello, I'm Meera 👋</h2>
+      <p>Electronics & Communication Engineer passionate about programming (C, C++, Python, Java) and IoT projects. I aim to learn, grow, and contribute in a professional environment.</p>
+      <div class="hero-info">
+        <div>📍 Trichy</div>
+        <div>📞 9655605336</div>
+        <div>✉️ meerabas.com@gmail.com</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="meera-full.jpg" alt="Meera B Full Photo" class="full-photo" />
+
+
+      <h3>Meera B</h3>
+      <p>B.E (ECE) - CGPA 8.5</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>To secure a position where I can learn, grow, and contribute to the success of the organization.</p>
+    <ul>
+      <li>Strong fundamentals in C/C++, Python, Java</li>
+      <li>Experience in electronics projects (IC555 brake indicator)</li>
+      <li>Built POS and House Rental Systems</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Retail POS System</h3>
+        <p>Inventory & billing system with real-time database update.</p>
+        <div class="tags">Java • DBMS</div>
+      </div>
+      <div class="project">
+        <h3>Brake Indicator Circuit</h3>
+        <p>IC555 monostable circuit for automotive braking indicator.</p>
+        <div class="tags">Electronics</div>
+      </div>
+      <div class="project">
+        <h3>PIN Generator</h3>
+        <p>Secure random PIN generator using Python libraries.</p>
+        <div class="tags">Python</div>
+      </div>
+      <div class="project">
+        <h3>House Rental System</h3>
+        <p>Java-based rental management system with property database.</p>
+        <div class="tags">Java • UI</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Certifications</h2>
+    <div class="skills">
+      <div class="skill-card">
+        <h4>Programming</h4>
+        <ul>
+          <li>C / C++</li>
+          <li>Python</li>
+          <li>Java</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Certifications</h4>
+        <ul>
+          <li>NPTEL – Python for Data Science</li>
+          <li>TCS iON – Interview Skills</li>
+          <li>Infosys Springboard – Digital Marketing & AI</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Soft Skills</h4>
+        <ul>
+          <li>Leadership</li>
+          <li>Communication</li>
+          <li>Quick Learner</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <form id="contactForm">
+        <label>Name<br /><input type="text" name="name" required /></label><br />
+        <label>Email<br /><input type="email" name="email" required /></label><br />
+        <label>Message<br /><textarea name="message" rows="4" required></textarea></label><br />
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><b>Address:</b> 5/488 Mela Ambalakara St, Keerambur, Thuraiyur, Trichy</p>
+        <p><b>Phone:</b> 9655605336</p>
+        <p><b>Email:</b> meerabas.com@gmail.com</p>
+        <p><b>Languages:</b> Tamil, English</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Meera B • Designed with 💖
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
